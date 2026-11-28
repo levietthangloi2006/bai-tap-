@@ -7,6 +7,11 @@ header {
 }
 nav {
   background-color: #a3c2e0;
+  display: inline-block;
+  width: 80%;
+}
+nav img {
+  width: 10%;
 }
 main {
   background-color: #f4f7f9;
@@ -15,9 +20,29 @@ main {
 footer {
   background-color: #d9e6f2;
 }
+/* 
 li {
   display: inline-block;
   width: 150px;
+} 
+*/
+
+.grid {
+  display: grid;
+  grid-template-columns: 40% 40%;
+  justify-content: space-between; /* Hoặc space-around / center tùy theo ảnh mẫu phía trên đề bài */
+  align-items: center;
+  row-gap: 20px;
+}
+
+.grid img {
+  width: 100%;
+}
+
+.flex {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around; /* Hoặc space-between / center tùy theo ảnh mẫu phía trên đề bài */
 }
 h1 {
   text-align: center;
